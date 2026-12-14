@@ -15,7 +15,7 @@
                 "box": {
                     "comment": "",
                     "id": "obj-29",
-                    "index": 0,
+                    "index": 1,
                     "maxclass": "outlet",
                     "numinlets": 1,
                     "numoutlets": 0,
@@ -140,7 +140,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 298.75, 169.0, 90.0, 22.0 ],
-                    "text": "scale 0. 1. 0. 5."
+                    "text": "scale 0. 1. 2. 8."
                 }
             },
             {
@@ -169,11 +169,11 @@
                 "box": {
                     "id": "obj-10",
                     "maxclass": "newobj",
-                    "numinlets": 2,
+                    "numinlets": 3,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 108.0, 236.0, 43.0, 22.0 ],
-                    "text": "cycle~"
+                    "patching_rect": [ 108.0, 236.0, 40.0, 22.0 ],
+                    "text": "rect~"
                 }
             },
             {
@@ -201,7 +201,7 @@
                 "box": {
                     "comment": "",
                     "id": "obj-5",
-                    "index": 0,
+                    "index": 2,
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
@@ -213,7 +213,7 @@
                 "box": {
                     "comment": "",
                     "id": "obj-1",
-                    "index": 0,
+                    "index": 1,
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
@@ -335,18 +335,6 @@
                     "source": [ "obj-5", 0 ]
                 }
             }
-        ],
-        "parameters": {
-            "parameterbanks": {
-                "0": {
-                    "index": 0,
-                    "name": "",
-                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
-                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
-                }
-            },
-            "inherited_shortname": 1
-        },
-        "autosave": 0
+        ]
     }
 }
