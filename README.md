@@ -4,7 +4,7 @@
 
 **ASCIIPHONE** is a musical instrument that combines expression through written word and expression through music by mapping the ASCII value of each letter to a pitch, allowing for writting text and music at the same time. Punctuation shapes the sound like musical phrasing, a foot pedal sustains notes into chords, and a touch bar changes the timbre. It runs in Max 9, with an optional Bela board for the hardware controls.
 
-[Project website](WEBSITE_LINK)
+[Project website](https://sites.google.com/view/asciiphone/the-instrument)
 
 Created for the IDMT module at Queen Mary University of London, 2026.
 
