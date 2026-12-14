@@ -44,7 +44,23 @@ The exact envelope values for each character are in the comments of the Max patc
 - **Saw**: sawtooth
 - **FM**: 1:1 frequency modulation, with the index scaled by pitch
 
-Enter switches the timbre. The touch bar makes the FM timbre duller or brighter.
+Enter switches the timbre.
+
+## Hardware
+
+- **Foot pedal**: Sustan control -> Enables the sustainNote.maxpat, making every note hold until release, causing words to build a chord letter by letter, instead of playing a monophonic melodic line.
+- **Trill Bar**: Timbre control -> Touching or sliding higher on the trill bar makes the sound brighter, lower makes it duller.
+
+Both hardware components are connected to a Bela Gem board and communicating with MAX through OSC. However, the physical components can be optional, since their actions are already embedded on Max. Having the components would make their use smoother, without needing to interrupt typing, but you can still get the effects only through Max.
+
+## Max patches needed
+In this repository you can find the process of making ASCIIphone. For the complete final version and instrument, the patches you need are:
+- ASCIIphone_main.maxpat
+- fmtone.maxpat
+- sustainNote.maxpat
+- history.js
+- _main.pd (The main patch running on Bela)
+- render.cpp (C++ wrapper to make Bela read input from the USB-A port, where the foot pedal is connected)
 
 ---
 
