@@ -62,7 +62,6 @@ In this repository you can find the process of making ASCIIphone. For the comple
 - _main.pd (The main patch running on Bela)
 - render.cpp (C++ wrapper to make Bela read input from the USB-A port, where the foot pedal is connected)
 
----
 
 ## AI assistance
 
